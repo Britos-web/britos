@@ -1,4 +1,3 @@
-import ImageWithText from '@/components/sections/ImageWithText'
 import FeaturedCollection from '@/components/sections/FeaturedCollection'
 import Features from '@/components/sections/Features'
 import AboutSection from '@/components/sections/AboutSection'
